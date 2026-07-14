@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benish M — Freelancer</title>
+<meta name="description" content="Benish M — MERN Stack Developer, Digital Marketing Specialist & Video Editor.">
+<link rel="icon" type="img" href="/assets/WhatsApp Image 2026-07-14 at 7.23.51 PM.jpeg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+<!-- ===== TIMELINE SCRUBBER NAV ===== -->
+<nav class="scrubber" id="scrubber" aria-label="Section timeline">
+  <div class="scrubber-track">
+    <div class="scrubber-playhead" id="playhead"></div>
+    <a href="#home" class="scrub-mark" data-time="00:00" data-label="Home"><span class="tc">00:00</span><span class="lbl">Home</span></a>
+    <a href="#about" class="scrub-mark" data-time="00:12" data-label="About"><span class="tc">00:12</span><span class="lbl">About</span></a>
+    <a href="#skills" class="scrub-mark" data-time="00:24" data-label="Skills"><span class="tc">00:24</span><span class="lbl">Skills</span></a>
+    <a href="#services" class="scrub-mark" data-time="00:36" data-label="Services"><span class="tc">00:36</span><span class="lbl">Services</span></a>
+    <a href="#portfolio" class="scrub-mark" data-time="00:48" data-label="Portfolio"><span class="tc">00:48</span><span class="lbl">Portfolio</span></a>
+    <a href="#experience" class="scrub-mark" data-time="01:00" data-label="Experience"><span class="tc">01:00</span><span class="lbl">Experience</span></a>
+    <a href="#testimonials" class="scrub-mark" data-time="01:12" data-label="Testimonials"><span class="tc">01:12</span><span class="lbl">Testimonials</span></a>
+    <a href="#contact" class="scrub-mark" data-time="01:24" data-label="Contact"><span class="tc">01:24</span><span class="lbl">Contact</span></a>
+  </div>
+</nav>
+
+<!-- mobile top bar -->
+<header class="mobile-bar">
+  <span class="mobile-logo">BM</span>
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#experience">Experience</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main>
+
+  <!-- ===== HERO — TRACK 00:00 ===== -->
+  <section id="home" class="section hero" style="--hero-bg: url('assets/hero-bg.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow mono">// now recording — track 00:00</p>
+      <h1 class="hero-title">
+        Benish builds it,<br>
+        <span class="accent-dev">codes it,</span>
+        <span class="accent-marketing">markets it,</span>
+        <span class="accent-video">cuts the trailer.</span>
+      </h1>
+      <p class="hero-sub">
+        A MERN Stack Developer who also runs the ad campaigns and edits the video —
+        so your product ships, gets seen, and looks good doing it.
+      </p>
+      <div class="hero-ctas">
+        <a href="#portfolio" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Hire Me</a>
+        <a href="assets/Frontend Developer.pdf" class="btn btn-ghost" download>Download Resume ↓</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="/assets/file_000000002f6871fab319981b751f1b1c.png" alt="Portrait of Benish M">
+      <span class="rec-badge mono">● REC</span>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+      <span class="scroll-line"></span> scroll
+    </a>
+  </section>
+
+  <!-- ===== ABOUT — TRACK 00:12 ===== -->
+  <section id="about" class="section about">
+    <p class="track-tag mono">TRACK 00:12 — ABOUT</p>
+    <div class="about-grid">
+      <div class="about-media">
+        <img src="/assets/Blured.jpeg" alt="Benish M at work">
+        <div class="about-frame-label mono">FRAME 0142 / TAKE 03</div>
+      </div>
+      <div class="about-copy">
+        <h3>Turning ideas into digital experiences.</h3>
+        <p>
+          I'm a Electronics &amp; Communication Engineering student who fell hard for the web —
+          so I taught myself the MERN stack and started shipping real products instead of waiting
+          for a syllabus to catch up. Somewhere along the way I picked up two more skills that
+          most developers outsource: running the ads that bring people to what I build, and
+          editing the video that gets them to stop scrolling.
+        </p>
+        <p>
+          That combination isn't a gimmick — it means I understand a product end-to-end.
+          I know why a landing page needs to load fast <em>and</em> convert, because I'm the one
+          who'll be running the Meta Ads pointing at it. I know why a demo reel needs a hook
+          in the first three seconds, because I've watched the drop-off graphs myself.
+        </p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num accent-dev">5+</span><span class="stat-label">web projects shipped</span></div>
+          <div class="stat"><span class="stat-num accent-marketing">3+</span><span class="stat-label">ad platforms managed</span></div>
+          <div class="stat"><span class="stat-num accent-video">5+</span><span class="stat-label">videos edited</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS — TRACK 00:24 ===== -->
+  <section id="skills" class="section skills">
+    <p class="track-tag mono">TRACK 00:24 — SKILLS</p>
+    <h2>Four tracks, one timeline.</h2>
+    <div class="skills-grid">
+
+      <div class="skill-card card-dev">
+        <h3><span class="dot dot-dev"></span>MERN Stack</h3>
+        <ul>
+          <li>HTML5</li><li>CSS3</li><li>JavaScript(ES6+)</li><li>Bootstrap</li>
+          <li>Tailwind CSS</li><li>React.js</li><li>Node.js</li><li>Express.js</li>
+          <li>MongoDB</li><li>REST APIs</li><li>Git &amp; GitHub</li>
+        </ul>
+      </div>
+
+      <div class="skill-card card-marketing">
+        <h3><span class="dot dot-marketing"></span>Digital Marketing</h3>
+        <ul>
+          <li>Meta Ads</li><li>SEO</li>
+          <li>Social Media Marketing</li>
+          <li>Email Marketing</li><li>Analytics</li><li>Lead Generation</li>
+        </ul>
+      </div>
+
+      <div class="skill-card card-video">
+        <h3><span class="dot dot-video"></span>Creative</h3>
+        <ul>
+          <li>Canva</li><li>Adobe Illustrator</li>
+          <li>Photoshop</li><li>CapCut</li>
+        </ul>
+      </div>
+
+      <div class="skill-card card-tools">
+        <h3><span class="dot dot-tools"></span>Tools</h3>
+        <ul>
+          <li>VS Code</li><li>GitHub</li><li>Vercel</li><li>Postman</li><li>Figma</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SERVICES — TRACK 00:36 ===== -->
+  <section id="services" class="section services">
+    <p class="track-tag mono">TRACK 00:36 — SERVICES</p>
+    <h2>What I can take off your plate.</h2>
+    <div class="services-grid">
+      <div class="service-item">
+        <span class="service-tc mono accent-dev">DEV</span>
+        <h3>MERN Stack Website Development</h3>
+        <p>Full-stack builds — React front end, Node/Express back end, MongoDB where data needs to live.</p>
+      </div>
+      <div class="service-item">
+        <span class="service-tc mono accent-dev">DEV</span>
+        <h3>Landing Pages &amp; React Web Apps</h3>
+        <p>Fast, responsive pages built to convert, plus custom React applications for more complex needs.</p>
+      </div>
+      <div class="service-item">
+        <span class="service-tc mono accent-dev">DEV</span>
+        <h3>Portfolio &amp; Business Websites</h3>
+        <p>Sites that make a person or a business look as good online as they are in person.</p>
+      </div>
+      <div class="service-item">
+        <span class="service-tc mono accent-marketing">ADS</span>
+        <h3>SEO &amp; Meta Ads Management</h3>
+        <p>Getting the site found organically, and paid campaigns that put it in front of the right people.</p>
+      </div>
+      <div class="service-item">
+        <span class="service-tc mono accent-marketing">ADS</span>
+        <h3>Social Media Management</h3>
+        <p>Consistent, on-brand presence and content calendars that actually get maintained.</p>
+      </div>
+      <div class="service-item">
+        <span class="service-tc mono accent-video">CUT</span>
+        <h3>Video &amp; Reels Editing</h3>
+        <p>Reels, YouTube Shorts, and long-form YouTube edits cut for retention, not just polish.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO — TRACK 00:48 ===== -->
+  <section id="portfolio" class="section portfolio">
+    <p class="track-tag mono">TRACK 00:48 — PORTFOLIO</p>
+    <h2>Selected work, by discipline.</h2>
+
+    <!-- Web Development -->
+    <div class="portfolio-sub">
+      <h3><span class="dot dot-dev"></span>Web Development</h3>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-thumb"><img src="assets/clock shop.png" alt="Clock Shop Ecommerce screenshot"></div>
+          <h4>Clock Shop Ecommerce</h4>
+          <p>Full React storefront for a luxury clock brand — product catalog, cart, and checkout flow.</p>
+          <div class="project-links">
+            <a href="https://clock-shop-eflv.vercel.app" class="proj-link">Live ↗</a>
+            <a href="https://github.com/benishm48-create" class="proj-link">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-thumb"><img src="assets/Screenshot 2026-03-12 174539.png" alt="Restaurant Booking Website screenshot"></div>
+          <h4>Restaurant Table Booking</h4>
+          <p>Reservation system with real-time table availability and confirmation flow.</p>
+          <div class="project-links">
+            <a href="https://restaurant-table-booking-wheat.vercel.app" class="proj-link">Live ↗</a>
+            <a href="https://github.com/benishm48-create" class="proj-link">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-thumb"><img src="assets/Screenshot 2026-03-12 175117.png" alt="Fruit Shop Website screenshot"></div>
+          <h4>Fruits Online Shopping</h4>
+          <p>Fresh-produce ecommerce site with category filtering and a lightweight cart.</p>
+          <div class="project-links">
+            <a href="https://fruits-online-shopping.vercel.app" class="proj-link">Live ↗</a>
+            <a href="https://github.com/benishm48-create" class="proj-link">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-thumb"><img src="assets/Screenshot 2026-07-14 201001.png" alt="MERN Dashboard screenshot"></div>
+          <h4>My Freelancing PortFolio</h4>
+          <p>Building modern websites, growing brands through digital marketing, and creating engaging videos that help businesses stand out online.</p>
+          <div class="project-links">
+            <a href="https://freelancing-port-folio.vercel.app" class="proj-link">Live ↗</a>
+            <a href="https://github.com/benishm48-create" class="proj-link">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Digital Marketing -->
+    <div class="portfolio-sub">
+      <h3><span class="dot dot-marketing"></span>Digital Marketing</h3>
+      <div class="campaign-grid">
+        <article class="campaign-card">
+          <h4>Local Business Promotion</h4>
+          <dl>
+            <dt>Platform</dt><dd>Meta Ads</dd>
+            <dt>Goal</dt><dd>Lead Generation</dd>
+            <dt>Audience</dt><dd>Tamil Nadu, 18–45</dd>
+            <dt>Creative</dt><dd>Carousel + Video</dd>
+            <dt>Result</dt><dd class="accent-marketing">Increased inbound inquiries</dd>
+          </dl>
+        </article>
+        <article class="campaign-card">
+          <h4>Brand Visibility Push</h4>
+          <dl>
+            <dt>Platform</dt><dd>Instagram + Google Ads</dd>
+            <dt>Goal</dt><dd>Reach &amp; Awareness</dd>
+            <dt>Audience</dt><dd>Local service-area shoppers</dd>
+            <dt>Creative</dt><dd>Short-form video + static ads</dd>
+            <dt>Result</dt><dd class="accent-marketing">Higher profile engagement</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+
+    <!-- Video Editing -->
+    <div class="portfolio-sub">
+      <h3><span class="dot dot-video"></span>Video Editing</h3>
+      <div class="video-grid">
+        <div class="video-thumb"><img src="assets/" alt="Instagram Reel sample"><span class="video-tag mono">Reel</span></div>
+        <div class="video-thumb"><img src="assets/video-shorts-1.jpg" alt="YouTube Shorts sample"><span class="video-tag mono">Shorts</span></div>
+        <div class="video-thumb"><img src="assets/video-ad-1.jpg" alt="Product Advertisement sample"><span class="video-tag mono">Ad</span></div>
+        <div class="video-thumb"><img src="assets/video-promo-1.jpg" alt="Promotional Video sample"><span class="video-tag mono">Promo</span></div>
+        <div class="video-thumb"><img src="assets/video-motion-1.jpg" alt="Motion Graphics sample"><span class="video-tag mono">Motion</span></div>
+        <div class="video-thumb"><img src="assets/video-reel-2.jpg" alt="Reel sample two"><span class="video-tag mono">Reel</span></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===== EXPERIENCE — TRACK 01:00 ===== -->
+  <section id="experience" class="section experience">
+    <p class="track-tag mono">TRACK 01:00 — EXPERIENCE</p>
+    <h2>The credits so far.</h2>
+    <div class="timeline-list">
+      <div class="timeline-item">
+        <span class="tl-tc mono">2025</span>
+        <div class="tl-body">
+          <h3>Frontend Developer Intern — ALO Info-Tech, Nagercoil</h3>
+          <p>Built and shipped responsive interfaces, working directly with a live product team.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <span class="tl-tc mono">Ongoing</span>
+        <div class="tl-body">
+          <h3>Freelance Web Developer</h3>
+          <p>Designing and building MERN stack sites for small businesses and personal brands.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <span class="tl-tc mono">Ongoing</span>
+        <div class="tl-body">
+          <h3>Freelance Digital Marketer</h3>
+          <p>Running Meta and Google Ad campaigns end-to-end, from creative to reporting.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <span class="tl-tc mono">Ongoing</span>
+        <div class="tl-body">
+          <h3>Freelance Video Editor</h3>
+          <p>Editing reels, shorts, and promotional videos for brands and independent creators.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS — TRACK 01:12 ===== -->
+  <section id="testimonials" class="section testimonials">
+    <p class="track-tag mono">TRACK 01:12 — TESTIMONIALS</p>
+    <h2>What people are saying.</h2>
+    <div class="testimonial-placeholder">
+      <p>Client reviews will roll in here as projects wrap — check back soon, or be the first to leave one.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT — TRACK 01:24 ===== -->
+  <section id="contact" class="section contact">
+    <div class="contact-bg" style="--contact-bg: url('assets/contact-bg.jpg');"></div>
+    <p class="track-tag mono">TRACK 01:24 — CONTACT</p>
+    <h2>Cut. That's a wrap — let's talk.</h2>
+    <p class="contact-sub">Got a project, a campaign, or a video that needs editing? I'm one message away.</p>
+
+    <div class="contact-grid">
+      <div class="contact-links">
+        <a href="mailto:benishm48@gmail.com" class="contact-row">
+          <span class="mono">Email</span><span>benishm48@gmail.com</span>
+        </a>
+        <a href="tel:+918122683029" class="contact-row">
+          <span class="mono">Phone</span><span>+91 81226 83029</span>
+        </a>
+        <a href="https://www.linkedin.com/in/benish-m-9a60593b4?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="contact-row" target="_blank" rel="noopener">
+          <span class="mono">LinkedIn</span><span>benish-m-linkedIn↗</span>
+        </a>
+        <a href="https://github.com/benishm48-create" class="contact-row" target="_blank" rel="noopener">
+          <span class="mono">GitHub</span><span>benishm48-create ↗</span>
+        </a>
+        <a href="#" class="contact-row" target="_blank" rel="noopener">
+          <span class="mono">WhatsApp</span><span>Chat now ↗</span>
+        </a>
+        <a href="#" class="contact-row" target="_blank" rel="noopener">
+          <span class="mono">Fiverr / Upwork</span><span>View profile ↗</span>
+        </a>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+
+    <footer class="footer">
+      <span class="mono">© 2026 Benish M — end of reel</span>
+    </footer>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
